@@ -1,0 +1,8 @@
+docs/_build/
+dist/
+.venv/
+.virtual_documents/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
